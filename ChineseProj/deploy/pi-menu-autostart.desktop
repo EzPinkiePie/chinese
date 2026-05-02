@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Pi Touch Menu (автозапуск)
+X-GNOME-Autostart-enabled=true
+Exec=/home/pi/ChineseProj/.venv/bin/python /home/pi/ChineseProj/run_menu.py
+Hidden=false
+NoDisplay=false

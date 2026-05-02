@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pi Touch Menu
+Comment=Сенсорное меню управления
+Exec=/home/pi/ChineseProj/.venv/bin/python /home/pi/ChineseProj/run_menu.py
+Icon=applications-utilities
+Terminal=false
+Categories=Utility;
